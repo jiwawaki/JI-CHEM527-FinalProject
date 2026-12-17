@@ -28,6 +28,8 @@ When the student asks for a plan, give it in words and write no code until the s
 
 The student replaces the three lines below and adds a line each time they correct the assistant on the same point twice.
 
-- Question: (one sentence)
-- Data: (the file in `data/`, what one row is, and its source URL and access date)
-- Measured variable: (its column name and unit)
+- Question: Which of eight vegetable oils can ¹H NMR quantify when blended into olive oil, does a one-band calibration on the bis-allylic signal fail for the oils whose linoleic content matches olive oil's, and does partial least squares (PLS) analysis on the whole spectrum succeed where it fails?
+- Data: a) relative path:'data/BLEND-EVOO-OO-VO_NMR_raw-data.xlsx', b) example row: "Sample name Olive oil type Vegetal oil  % VO  Rep       2.81       2.79  \
+0  2%EVAO-EVOO2_1           EVOO        EVAO     2    1   8.428488  22.650776" , c) source URL and access date: "doi:10.1016/j.foodchem.2021.130588. License CC BY 4.0.
+Accessed 12/07/2026"
+- Measured variable: The last 542 columns of the dataframe are intensity measurements at the corresponding ppm value of a 1H NMR of a sample.
